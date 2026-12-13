@@ -1,0 +1,1 @@
+__pycache__/\n*.py[cod]\n*.egg-info/\n.venv/\n.pytest_cache/\ndist/\nbuild/\n.coverage\n
